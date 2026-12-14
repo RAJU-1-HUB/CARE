@@ -1,0 +1,13 @@
+palindrome
+factorial
+prime/not
+fibonnaic series
+right angled triangle of with star &numbers
+inverted triangle
+pyramid
+print a number 1 to 50 which are not divisible by 3
+read the number until user enter 0 and print they sum
+check whether the number is palindrome /not
+print the multiplication table numbered upto 10
+inverted number triangled
+write a program to find gcd of two numbers
